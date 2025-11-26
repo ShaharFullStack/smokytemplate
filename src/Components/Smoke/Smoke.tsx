@@ -87,7 +87,7 @@ const Smoke: React.FC = () => {
             color: 0x5DC0CD, // Turquoise from brand colors
             map: smokeTexture,
             transparent: true,
-            opacity: 0.2,
+            opacity: 1,
           });
 
           for (let p = 0; p < 290; p++) {

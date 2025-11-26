@@ -78,6 +78,10 @@ h2 {
 .shadow-hover:hover {
     box-shadow: var(--shadow-lg);
 }
+footer {
+    grid-area: footer;
+    z-index: 10;
+}
 
 /* Media Queries */
 @media (max-width: 768px) {
