@@ -6,7 +6,7 @@ import "./Copyrights.css";
         const year = new Date().getFullYear();
         return (
             <div className="Container">
-                <p className="CopyrightsText">All Rights Reserved To Shahar Maoz {year} ©</p>
+                <p className="CopyrightsText">All Rights Reserved To... {year} ©</p>
             </div>
         );
     }

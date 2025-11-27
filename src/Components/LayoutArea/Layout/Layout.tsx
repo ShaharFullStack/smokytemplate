@@ -8,11 +8,11 @@ import "./Layout.css";
 export function Layout(): JSX.Element {
     return (
         <div className="Layout">
-            <Smoke />
 
             <Header />
             <main className="layout-main">
                 <div className="main-content-wrapper">
+            <Smoke />
                     <Routing />
                 </div>
             </main>

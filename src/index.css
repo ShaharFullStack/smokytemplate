@@ -67,10 +67,9 @@ html, body, #root {
     font-family: monospace;
     margin: 0;
     padding: 0;
-    background-image: linear-gradient(to right, rgba(35, 199, 199, 1), rgba(255, 166, 0, 1));
     text-align: center;
     color: var(--text-primary);
-    z-index: 3;
+    z-index: 2;
 }
 
 /* Typography */

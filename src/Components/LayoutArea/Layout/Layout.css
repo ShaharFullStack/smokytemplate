@@ -12,9 +12,7 @@
         "main"
         "footer";
     min-height: 100vh;
-    background-image: linear-gradient(to right, rgba(35, 199, 199, 0.1), rgba(255, 166, 0, 0.1));
-    background-attachment: fixed;
-    z-index: 3;
+    background: var(--bg-primary);
 }
 
 /* Typography */

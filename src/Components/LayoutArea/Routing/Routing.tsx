@@ -14,8 +14,6 @@ export function Routing(): React.ReactElement {
             <Routes>
                 <Route path="/" element={<Navigate to="/home" />} />
                 <Route path="/home" element={<Home />} />
-
-
                 <Route path="/contact-us" element={<ContactUs />} />
                 <Route path="/about" element={<About />} />
                 {/* Admin-specific routes */}
